@@ -1,0 +1,10 @@
+# Puzzle inputs: AoC asks that they are not shared publicly
+input.txt
+**/input.txt
+
+# Build artifacts
+sol
+*.o
+*.out
+__pycache__/
+.venv/
