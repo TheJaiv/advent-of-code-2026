@@ -8,3 +8,7 @@ sol
 *.out
 __pycache__/
 .venv/
+
+# Local build/editor artifacts
+*.bin
+.cph/
