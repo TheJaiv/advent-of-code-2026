@@ -1,0 +1,9 @@
+{
+  "year": 2026,
+  "days_total": 12,
+  "days": {
+    "1": { "stars": 2, "langs": ["C++"] },
+    "2": { "stars": 2, "langs": ["C++"] }
+  },
+  "past": {}
+}

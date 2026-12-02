@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" width="1000" height="214" role="img" aria-label="Stats: 4 stars, 2 days cleared, streak 2">
+<title>Stats: 4 stars, 2 days cleared, streak 2</title>
+<defs><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glowbig" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd84d"/><stop offset=".6" stop-color="#ff9f1c"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1f"/><stop offset="1" stop-color="#150f38"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;}.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.12}50%{opacity:1}}.fall{animation:fall linear infinite}@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(var(--h,340px))}}.sway{animation:sway ease-in-out infinite alternate}@keyframes sway{from{transform:translateX(-12px)}to{transform:translateX(12px)}}.twk{transform-box:fill-box;transform-origin:center;animation:twk 2.4s ease-in-out infinite}@keyframes twk{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.82}}.blink{animation:blink 2s ease-in-out infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:.6}}.in{animation:in 1.2s ease both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.w1{animation:wv 9s linear infinite}.w2{animation:wv 14s linear infinite}@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-500px)}}.val{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-weight:800}.lab{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:3px}</style>
+<rect width="1000" height="214" rx="18" fill="url(#bgs)"/>
+<g class="in" style="animation-delay:0.0s"><rect x="40" y="20" width="215" height="100" rx="14" fill="#11162e" stroke="#262d57"/><rect x="40" y="20" width="4" height="100" rx="2" fill="#ffd84d"/><text class="lab" x="62" y="48" font-size="11" fill="#8892c7">STARS</text><text class="val" x="62" y="96" font-size="44" fill="#ffd84d">4<tspan font-size="20" fill="#8892c7"> / 24</tspan></text></g>
+<g class="in" style="animation-delay:0.1s"><rect x="275" y="20" width="215" height="100" rx="14" fill="#11162e" stroke="#262d57"/><rect x="275" y="20" width="4" height="100" rx="2" fill="#5ad7ff"/><text class="lab" x="297" y="48" font-size="11" fill="#8892c7">DAYS CLEARED</text><text class="val" x="297" y="96" font-size="44" fill="#5ad7ff">2<tspan font-size="20" fill="#8892c7"> / 12</tspan></text></g>
+<g class="in" style="animation-delay:0.2s"><rect x="510" y="20" width="215" height="100" rx="14" fill="#11162e" stroke="#262d57"/><rect x="510" y="20" width="4" height="100" rx="2" fill="#ff6ec7"/><text class="lab" x="532" y="48" font-size="11" fill="#8892c7">STREAK</text><text class="val" x="532" y="96" font-size="44" fill="#ff6ec7">2<tspan font-size="20" fill="#8892c7"> days</tspan></text></g>
+<g class="in" style="animation-delay:0.3s"><rect x="745" y="20" width="215" height="100" rx="14" fill="#11162e" stroke="#262d57"/><rect x="745" y="20" width="4" height="100" rx="2" fill="#7cf5a0"/><text class="lab" x="767" y="48" font-size="11" fill="#8892c7">NEXT UP</text><text class="val" x="767" y="96" font-size="44" fill="#7cf5a0">Day 03<tspan font-size="20" fill="#8892c7"></tspan></text></g>
+<text class="lab" x="40" y="148" font-size="11" fill="#8892c7">PROGRESS</text>
+<text x="960" y="148" text-anchor="end" font-size="13" font-weight="700" fill="#ffd84d">16.7%</text>
+<rect x="40" y="156" width="920" height="22" rx="11" fill="#11162e" stroke="#262d57"/>
+<clipPath id="clipbar"><rect x="40" y="156" width="153.3" height="22" rx="11"/></clipPath>
+<rect x="40" y="156" width="0" height="22" rx="11" fill="url(#bar)"><animate attributeName="width" from="0" to="153.3" dur="1.6s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<g clip-path="url(#clipbar)"><rect x="-140" y="156" width="140" height="22" fill="url(#shine)"><animate attributeName="x" from="-100" to="193.3" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></rect></g>
+<line x1="78.3" y1="157" x2="78.3" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="116.7" y1="157" x2="116.7" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="155.0" y1="157" x2="155.0" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="193.3" y1="157" x2="193.3" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="231.7" y1="157" x2="231.7" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="270.0" y1="157" x2="270.0" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="308.3" y1="157" x2="308.3" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="346.7" y1="157" x2="346.7" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="385.0" y1="157" x2="385.0" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="423.3" y1="157" x2="423.3" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="461.7" y1="157" x2="461.7" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="500.0" y1="157" x2="500.0" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="538.3" y1="157" x2="538.3" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="576.7" y1="157" x2="576.7" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="615.0" y1="157" x2="615.0" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="653.3" y1="157" x2="653.3" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="691.7" y1="157" x2="691.7" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="730.0" y1="157" x2="730.0" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="768.3" y1="157" x2="768.3" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="806.7" y1="157" x2="806.7" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="845.0" y1="157" x2="845.0" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<line x1="883.3" y1="157" x2="883.3" y2="177" stroke="#0b1020" stroke-width="2" opacity=".7"/>
+<line x1="921.7" y1="157" x2="921.7" y2="177" stroke="#0b1020" stroke-width="1" opacity=".7"/>
+<text x="78.3" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">01</text>
+<text x="155.0" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">02</text>
+<text x="231.7" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">03</text>
+<text x="308.3" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">04</text>
+<text x="385.0" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">05</text>
+<text x="461.7" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">06</text>
+<text x="538.3" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">07</text>
+<text x="615.0" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">08</text>
+<text x="691.7" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">09</text>
+<text x="768.3" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">10</text>
+<text x="845.0" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">11</text>
+<text x="921.7" y="198" text-anchor="middle" font-size="10" fill="#5f6aa0" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;">12</text>
+</svg>
