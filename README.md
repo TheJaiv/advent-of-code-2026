@@ -8,7 +8,7 @@ Each day is solved in **Python first**, then re-implemented in **C++** where it 
 | Day | Part 1 | Part 2 | Python | C++ | Notes |
 |----:|:------:|:------:|:------:|:---:|-------|
 | 01 | ⭐ | ⭐ |  | ✅ | C++ solutions in `2026/day01/` |
-| 02 |  |  |  |  |  |
+| 02 | ⭐ | ⭐ |  | ✅ | C++ solutions in `2026/day02/` |
 | 03 |  |  |  |  |  |
 | 04 |  |  |  |  |  |
 | 05 |  |  |  |  |  |
@@ -20,7 +20,7 @@ Each day is solved in **Python first**, then re-implemented in **C++** where it 
 | 11 |  |  |  |  |  |
 | 12 |  |  |  |  |  |
 
-**Stars this year: 2 / 24**
+**Stars this year: 4 / 24**
 
 ## Past years (practice)
 
